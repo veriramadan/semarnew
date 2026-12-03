@@ -1,0 +1,96 @@
+@font-face {
+  font-family: 'Manrope';
+  src: url('/fonts/manrope-latin-wght.woff2') format('woff2');
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+  --font-sans: 'Manrope', 'Avenir Next', 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'SFMono-Regular', 'Cascadia Mono', 'Roboto Mono', ui-monospace, monospace;
+  --canvas: #f3f1ec;
+  --surface: #fbfaf7;
+  --surface-2: #ece8e0;
+  --surface-3: #ffffff;
+  --ink: #14161a;
+  --ink-2: #565c64;
+  --ink-3: #5f656c;
+  --line: #ded9d1;
+  --line-strong: #c6c0b6;
+  --accent: #b3123c;
+  --accent-fill: #b3123c;
+  --accent-fill-hover: #8f0e30;
+  --on-accent: #ffffff;
+  --accent-soft: #f9e3e9;
+  --accent-ink: #9d1135;
+  --success: #0f6b5c;
+  --success-soft: #d9f3ec;
+  --warning: #8a4b00;
+  --warning-soft: #f8ead3;
+  --danger: #a4161a;
+  --danger-soft: #f9e0e0;
+  --focus: #b3123c;
+  --balance-bg: #14161a;
+  --balance-ink: #f4f1ec;
+  --balance-muted: #b9b4ad;
+  --balance-action-bg: #f4f1ec;
+  --balance-action-ink: #14161a;
+  --auth-panel: #14161a;
+  --auth-panel-ink: #f4f1ec;
+  --auth-panel-muted: #b9b4ad;
+  --shadow-dialog: 0 24px 80px rgb(20 22 26 / 0.28);
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+  --radius-full: 999px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --content-max: 1160px;
+  --topbar-h: 64px;
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+  --canvas: #0d0f11;
+  --surface: #16191c;
+  --surface-2: #1e2226;
+  --surface-3: #252a2f;
+  --ink: #f4f1ec;
+  --ink-2: #b9b4ad;
+  --ink-3: #8c8882;
+  --line: #2c3136;
+  --line-strong: #41474d;
+  --accent: #fb7185;
+  --accent-fill: #f4f1ec;
+  --accent-fill-hover: #ffffff;
+  --on-accent: #14161a;
+  --accent-soft: #3a1520;
+  --accent-ink: #fda4af;
+  --success: #5eead4;
+  --success-soft: #10302b;
+  --warning: #fbbf24;
+  --warning-soft: #33240c;
+  --danger: #fca5a5;
+  --danger-soft: #351619;
+  --focus: #fb7185;
+  --balance-bg: #f4f1ec;
+  --balance-ink: #14161a;
+  --balance-muted: #565c64;
+  --balance-action-bg: #14161a;
+  --balance-action-ink: #f4f1ec;
+  --auth-panel: #16191c;
+  --auth-panel-ink: #f4f1ec;
+  --auth-panel-muted: #b9b4ad;
+  --shadow-dialog: 0 24px 80px rgb(0 0 0 / 0.5);
+}

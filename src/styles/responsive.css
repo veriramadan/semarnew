@@ -1,0 +1,277 @@
+@media (max-width: 1024px) {
+  .dashboard-grid,
+  .checkout-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .checkout-grid > .payment-panel {
+    position: static;
+  }
+}
+
+@media (max-width: 860px) {
+  :root {
+    --topbar-h: 58px;
+  }
+
+  .topbar__inner {
+    padding-inline: var(--space-4);
+    gap: var(--space-3);
+  }
+
+  .nav {
+    display: none;
+  }
+
+  .bottom-nav {
+    display: block;
+  }
+
+  .page {
+    padding: var(--space-6) var(--space-4) calc(var(--space-16) + var(--space-8));
+  }
+
+  .page-head {
+    margin-bottom: var(--space-6);
+  }
+
+  .app-footer {
+    padding: var(--space-4) var(--space-4) calc(var(--space-20) + var(--space-4));
+  }
+
+  .auth {
+    grid-template-columns: 1fr;
+  }
+
+  .auth__brand {
+    min-height: auto;
+    padding: var(--space-4) var(--space-4) var(--space-2);
+  }
+
+  .auth__brand::after {
+    display: none;
+  }
+
+  .auth__brand-copy {
+    padding: var(--space-3) 0 0;
+    gap: 0;
+  }
+
+  .auth__statement {
+    max-width: 30ch;
+    font-size: clamp(1.45rem, 5.6vw, 1.8rem);
+    line-height: 1.15;
+    letter-spacing: -0.03em;
+  }
+
+  .auth__lede,
+  .auth__points,
+  .auth__brand-foot {
+    display: none;
+  }
+
+  .auth__panel {
+    justify-content: flex-start;
+    padding: var(--space-4) var(--space-5) var(--space-10);
+  }
+
+  .auth-card {
+    width: 100%;
+  }
+
+  .auth-card__head {
+    margin-bottom: var(--space-5);
+  }
+
+  .toast-region {
+    bottom: calc(76px + env(safe-area-inset-bottom));
+  }
+}
+
+@media (max-width: 640px) {
+  .topbar__actions {
+    gap: 2px;
+  }
+
+  .topbar__actions .icon-btn {
+    width: 36px;
+    height: 36px;
+  }
+
+  .account-chip {
+    padding: 4px;
+    border: 0;
+    background: transparent;
+  }
+
+  .account-chip__label {
+    display: none;
+  }
+
+  .brand {
+    font-size: 1.05rem;
+    gap: 8px;
+  }
+
+  .brand__mark {
+    width: 24px;
+    height: 24px;
+  }
+
+  .page-title {
+    font-size: clamp(1.8rem, 8vw, 2.2rem);
+  }
+
+  .page-sub {
+    font-size: 0.9375rem;
+  }
+
+  .section {
+    margin-top: var(--space-8);
+  }
+
+  .section-head {
+    align-items: center;
+  }
+
+  .balance {
+    min-height: 244px;
+    padding: var(--space-5);
+  }
+
+  .balance__top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-3);
+  }
+
+  .balance__amount {
+    font-size: clamp(2.4rem, 11vw, 3rem);
+  }
+
+  .package-card {
+    min-height: 188px;
+  }
+
+  .balance__foot {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .balance__foot .btn {
+    width: 100%;
+  }
+
+  .checkout-summary,
+  .payment-panel,
+  .qr-panel,
+  .result-panel,
+  .account-card {
+    padding: var(--space-5);
+  }
+
+  .checkout-summary {
+    order: 1;
+  }
+
+  .payment-panel,
+  .qr-panel,
+  .result-panel {
+    order: 2;
+  }
+
+  .method {
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: var(--space-3);
+    padding: 12px;
+  }
+
+  .method__trailing {
+    grid-column: 2;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 8px;
+    text-align: start;
+  }
+
+  .method__check {
+    grid-column: 3;
+    grid-row: 1;
+  }
+
+  .method__reason {
+    max-width: none;
+  }
+
+  .history__row {
+    padding: var(--space-3) var(--space-4);
+  }
+
+  .history__amount {
+    font-size: 0.82rem;
+  }
+
+  .dialog__actions {
+    flex-direction: column-reverse;
+  }
+
+  .dialog__actions .btn {
+    width: 100%;
+  }
+
+  .auth__panel {
+    padding-inline: var(--space-4);
+  }
+
+  .auth__brand {
+    padding-inline: var(--space-4);
+  }
+
+  .auth-card__title {
+    font-size: 1.7rem;
+  }
+}
+
+@media (max-width: 400px) {
+  .topbar .demo-chip {
+    display: none;
+  }
+  .bottom-nav__link {
+    font-size: 0.62rem;
+    gap: 2px;
+  }
+
+  .topbar__inner {
+    padding-inline: var(--space-3);
+  }
+
+  .page {
+    padding-inline: var(--space-3);
+  }
+
+  .app-footer {
+    padding-inline: var(--space-3);
+  }
+
+  .package-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .summary-price {
+    font-size: 1.55rem;
+  }
+
+  .status-chip,
+  .badge {
+    white-space: normal;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spinner {
+    animation: none;
+    opacity: 0.6;
+    border-right-color: currentColor;
+  }
+}

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="id" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f3f1ec" />
+    <meta name="description" content="©Gavinka Channel X Verys²² — cek pulsa, beli paket data, dan bayar dengan QRIS atau pulsa." />
+    <title>©Gavinka Channel X Verys²² — pulsa & paket data</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script src="/theme-boot.js"></script>
+    <link rel="preload" href="/fonts/manrope-latin-wght.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <div class="boot-screen" role="status" aria-live="polite">
+        <span class="brand brand--boot"><span class="brand__mark" aria-hidden="true"></span>©Gavinka Channel X Verys²²</span>
+        <span class="spinner spinner--lg" aria-hidden="true"></span>
+        <span class="muted">Menyiapkan akun…</span>
+      </div>
+    </div>
+    <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+    <noscript>
+      <div class="boot-screen">
+        <p>Aplikasi ini membutuhkan JavaScript.</p>
+      </div>
+    </noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -125,7 +125,7 @@ export function footer(): HTMLElement {
   return el(
     'footer',
     { class: 'app-footer' },
-    '© 2026 smatpren',
+    '© ASHTER 22',
   );
 }
 
